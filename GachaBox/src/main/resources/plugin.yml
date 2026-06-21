@@ -1,0 +1,14 @@
+name: GachaBox
+version: 1.0
+main: com.tinysx.gachabox.GachaBox
+api-version: '1.20'
+softdepend:
+  - PlaceholderAPI
+  - packetevents
+commands:
+  gachabox:
+    description: GachaBox command
+    usage: /gachabox <arg-1> <arg-2> <arg-3>
+  gb:
+    description: GachaBox command
+    usage: /gb <arg-1> <arg-2> <arg-3>
